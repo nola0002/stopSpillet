@@ -1,0 +1,167 @@
+<!doctype html>
+
+<html lang="da">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>SpilStop</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <h1 class="brand">SpilStop</h1>
+
+        <p class="subtitle">Et lille værktøj til at tage en pause fra gambling</p>
+
+    </div>
+
+</header>
+
+<main class="container">
+
+    <section class="card">
+
+        <h2>Hvorfor findes siden?</h2>
+
+        <p>
+
+            Gambling kan føles som “hygge” og underholdning – især når fokus ofte er på wins og store reaktioner.
+
+            Her kan du tage et konkret skridt og holde styr på, hvad du sparer ved at stoppe.
+
+        </p>
+
+        <p class="disclaimer">
+
+            Obs: Denne side kan ikke udelukke dig fra gambling-sider. Det skal gøres via ROFUS/udbydere.
+
+        </p>
+
+    </section>
+
+    <section class="grid">
+
+        <section class="card">
+
+            <h2>Få hjælp nu</h2>
+
+            <div class="stack">
+
+                <a class="btn" href="https://www.rofus.nu/" target="_blank" rel="noreferrer">Åbn ROFUS (selvudelukkelse)</a>
+
+                <a class="btn btn-secondary" href="https://www.stopspillet.dk/" target="_blank" rel="noreferrer">StopSpillet (Spillemyndigheden)</a>
+
+                <a class="btn btn-secondary" href="https://www.ludomani.dk/" target="_blank" rel="noreferrer">Center for Ludomani</a>
+
+                <a class="btn btn-secondary" href="https://www.sundhed.dk/" target="_blank" rel="noreferrer">Find hjælp via [sundhed.dk](http://sundhed.dk)</a>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Min plan</h2>
+
+            <label class="label" for="stopDate">Hvornår stoppede du (eller vil du stoppe)?</label>
+
+            <input id="stopDate" type="date" />
+
+            <label class="checkbox">
+
+                <input id="rofusDone" type="checkbox" />
+
+                Jeg har udelukket mig (fx via ROFUS)
+
+            </label>
+
+            <label class="label" for="note">Min grund (valgfrit)</label>
+
+            <textarea id="note" rows="4" placeholder="Fx: ‘Jeg vil ikke bruge penge når jeg er stresset’ …"></textarea>
+
+            <div class="row">
+
+                <button class="btn" id="savePlanBtn">Gem plan</button>
+
+                <button class="btn btn-ghost" id="resetBtn">Nulstil</button>
+
+            </div>
+
+            <p class="small" id="saveStatus" aria-live="polite"></p>
+
+        </section>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Hvor mange penge har du sparet?</h2>
+
+        <label class="label" for="weeklySpend">Hvad brugte du typisk pr. uge? (kr.)</label>
+
+        <input id="weeklySpend" type="number" min="0" step="10" placeholder="Fx 300" />
+
+        <div class="row">
+
+            <button class="btn" id="calcBtn">Beregn</button>
+
+            <button class="btn btn-secondary" id="saveSpendBtn">Gem beløb</button>
+
+        </div>
+
+        <div class="result">
+
+            <p class="result-big" id="savedAmount">—</p>
+
+            <p class="small" id="savedDetails"></p>
+
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Mini-tjekliste (hurtige steps)</h2>
+
+        <ul class="list">
+
+            <li>Slå casino-/betting-nyhedsbreve og notifikationer fra</li>
+
+            <li>Fjern apps / log ud af konti</li>
+
+            <li>Snak med én du stoler på (så det ikke bliver “hemmeligt”)</li>
+
+            <li>Brug ROFUS hvis du vil gøre det “sværere at falde i”</li>
+
+        </ul>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p class="small"></p>
+
+    </div>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
